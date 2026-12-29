@@ -50,8 +50,8 @@ nav img { border-radius: 0; }
 .head .thumb.big { width: 260px; height: 260px; font-size: 7rem; }
 
 /* Brand logos: white box for real logos, text for the name when there is no logo file */
-.logo-box { background: #fff; padding: 14px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.logo-box img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; border-radius: 0; }
+.logo-box { position: relative; background: #fff; overflow: hidden; }
+.logo-box img { position: absolute; top: 14px; left: 14px; width: calc(100% - 28px); height: calc(100% - 28px); object-fit: contain; border-radius: 0; }
 .thumb.name-only { background: linear-gradient(135deg, #3a5a94, #1f3358); color: var(--stitch); font: bold 1.4rem Georgia, serif; text-align: center; padding: 10px; }
 .big .thumb.name-only { font-size: 1.7rem; }
 .head .thumb.name-only { font-size: 1.05rem; }
