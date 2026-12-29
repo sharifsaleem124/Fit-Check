@@ -6,7 +6,7 @@ const brands = [
 const products = [
   { id: 1, brand: "Outfitters",         name: "Graphic T-shirt",  category: "Men",   price: 1990, fabric: "Cotton",       sizes: "S, M, L, XL" , image: "images/outfitters-graphic-tee.png" },
   { id: 2, brand: "Outfitters",         name: "Denim Jacket",     category: "Women", price: 5990, fabric: "Denim",        sizes: "S, M, L" , image: "images/outfitters-denim-jacket.png" },
-  { id: 3, brand: "Outfitters",         name: "Kids Hoodie",      category: "Kids",  price: 2990, fabric: "Cotton fleece", sizes: "4 to 10 years" , image: "images/outfitters-denim-jacket.png"},
+  { id: 3, brand: "Outfitters",         name: "Kids Hoodie",      category: "Kids",  price: 2990, fabric: "Cotton fleece", sizes: "4 to 10 years" , image: "images/outfitters-kids-hoddi.png"},
   { id: 4, brand: "Lama",               name: "Printed Kurta",    category: "Women", price: 3490, fabric: "Lawn",         sizes: "S, M, L" , image: "images/shirt.jpg"},
   { id: 5, brand: "Lama",               name: "Embroidered Top",  category: "Women", price: 4290, fabric: "Cotton",       sizes: "S, M, L" , image: "images/shirt.jpg"},
   { id: 6, brand: "Lama",               name: "Wide-leg Trousers", category: "Women", price: 2790, fabric: "Linen blend", sizes: "S, M, L" , image: "images/shirt.jpg"},
