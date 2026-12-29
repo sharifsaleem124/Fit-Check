@@ -35,7 +35,14 @@ if (!product) {
 } else {
   makeCrumb(getEl("crumb"), [["Home", "index.html"],
     [product.brand, "brand.html?brand=" + encodeURIComponent(product.brand)], [product.name, ""]]);
-  makeEl(getEl("details"), "div", product.name[0]).className = "thumb big";
+  if (product.image) {                      // photo if the product has one, otherwise a letter block
+    const img = makeEl(getEl("details"), "img");
+    img.src = product.image;
+    img.alt = product.name;
+    img.className = "product-photo";
+  } else {
+    makeEl(getEl("details"), "div", product.name[0]).className = "thumb big";
+  }
   const info = makeEl(getEl("details"), "div");
   makeEl(info, "h1", product.name);
   makeEl(info, "p", product.brand + ", Rs. " + product.price);
