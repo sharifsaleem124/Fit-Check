@@ -1,13 +1,3 @@
-// data.js (Ali): all content lives here. Change it to add brands and products.
-//
-// BRAND LOGOS: download each brand's logo from its official website, save it in the
-// images folder with the file name used below (for example images/outfitters.png).
-// Until the file exists, the site shows the brand name as text instead.
-//
-// PRODUCT PHOTOS: to add one, write   image: "images/shirt.jpg"   inside a product.
-//
-// The prices and sizes below are example values for this student project.
-// Replace them with the real ones from each brand's website.
 const brands = [
   { name: "Outfitters",         info: "Youth casual wear",       logo: "images/outfitters.png" },
   { name: "Lama",               info: "Women's fashion",         logo: "images/lama.png" },
