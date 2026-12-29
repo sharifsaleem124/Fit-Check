@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | FitCheck</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a class="logo" href="index.html"><img src="images/fitcheck-logo.svg" alt="FitCheck" width="139" height="34"></a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+  </nav>
+  <main>
+    <p id="crumb" class="muted"></p>
+    <div id="details" class="head"></div>
+    <h2>Ratings</h2>
+    <div id="bars" class="panel bars"></div>
+    <h2>Add your review</h2>
+    <form id="reviewForm" class="panel">
+      <label>Name <input id="name" type="text"></label>
+      <div class="row">
+        <label>Stars <select class="score" id="stars"></select></label>
+        <label>Fabric <select class="score" id="fabric"></select></label>
+        <label>Fit <select class="score" id="fit"></select></label>
+        <label>Color <select class="score" id="color"></select></label>
+        <label>Value <select class="score" id="value"></select></label>
+      </div>
+      <label>Comment <textarea id="comment"></textarea></label>
+      <button type="submit">Post review</button>
+      <p id="message" role="status"></p>
+    </form>
+    <h2>Reviews</h2>
+    <div id="reviews"></div>
+  </main>
+  <footer>FitCheck, a GE-100 semester project. Reviews are saved only in your browser. Brand names and logos belong to their owners.</footer>
+  <!-- Order matters: data and helpers first, then this page's code -->
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

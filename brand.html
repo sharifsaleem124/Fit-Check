@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brand | FitCheck</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a class="logo" href="index.html"><img src="images/fitcheck-logo.svg" alt="FitCheck" width="139" height="34"></a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+  </nav>
+  <main>
+    <p id="crumb" class="muted"></p>
+    <div class="head">
+      <div id="brandLogo"></div>
+      <div><h1 id="brandName"></h1><p id="brandInfo" class="muted"></p></div>
+    </div>
+    <h2>Products</h2>
+    <div id="tools">
+      <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+      <select id="category" aria-label="Category">
+        <option value="">All</option><option>Men</option><option>Women</option><option>Kids</option>
+      </select>
+    </div>
+    <div id="products" class="grid"></div>
+  </main>
+  <footer>FitCheck, a GE-100 semester project. Reviews are saved only in your browser. Brand names and logos belong to their owners.</footer>
+  <!-- Order matters: data and helpers first, then this page's code -->
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/brand.js"></script>
+</body>
+</html>

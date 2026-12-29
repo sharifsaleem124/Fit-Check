@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | FitCheck</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a class="logo" href="index.html"><img src="images/fitcheck-logo.svg" alt="FitCheck" width="139" height="34"></a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+  </nav>
+  <main>
+    <section class="hero">
+      <h1>Check the fit before you buy</h1>
+      <p>Real reviews on fabric, fit, color and value for money. Choose a brand to see its products.</p>
+    </section>
+    <div class="points">
+      <div class="panel"><h3>Fabric quality</h3><p class="muted">How the material feels and lasts after washing.</p></div>
+      <div class="panel"><h3>Fit</h3><p class="muted">Whether sizes run small, true or loose.</p></div>
+      <div class="panel"><h3>Value for money</h3><p class="muted">If the price is fair for what you get.</p></div>
+    </div>
+    <h2>Choose a brand</h2>
+    <p class="muted">Click a brand to see all of its products and reviews.</p>
+    <div id="brands" class="grid big"></div>
+  </main>
+  <footer>FitCheck, a GE-100 semester project. Reviews are saved only in your browser. Brand names and logos belong to their owners.</footer>
+  <!-- Order matters: data and helpers first, then this page's code -->
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
