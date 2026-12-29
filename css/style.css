@@ -51,10 +51,16 @@ nav img { border-radius: 0; }
 
 /* Brand logos: white box for real logos, text for the name when there is no logo file */
 .logo-box { position: relative; background: #fff; overflow: hidden; }
+/* The logo is placed inside the box and cannot make the box bigger, whatever its file size */
 .logo-box img { position: absolute; top: 14px; left: 14px; width: calc(100% - 28px); height: calc(100% - 28px); object-fit: contain; border-radius: 0; }
 .thumb.name-only { background: linear-gradient(135deg, #3a5a94, #1f3358); color: var(--stitch); font: bold 1.4rem Georgia, serif; text-align: center; padding: 10px; }
 .big .thumb.name-only { font-size: 1.7rem; }
 .head .thumb.name-only { font-size: 1.05rem; }
+
+/* Product photos: same size for every photo, cropped to fit, never stretched */
+.card > img { width: 100%; height: 150px; object-fit: cover; }
+.product-photo { width: 260px; height: 260px; object-fit: cover; }
+@media (max-width: 600px) { .product-photo { width: 100%; height: 200px; } }
 
 /* Forms */
 input, select, textarea, button { font: inherit; padding: 10px 12px; max-width: 100%; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); }
