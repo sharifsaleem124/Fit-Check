@@ -1,7 +1,6 @@
-// brand.js (Sharif and Ali): products of one brand, with search and category filter.
+// products of one brand, with search and category filter.
 const brandName = params.get("brand");
 const brandProducts = products.filter(p => p.brand === brandName);
-
 // Show one clickable card for every product in the list
 function showProducts(list) {
   const box = getEl("products");
@@ -22,7 +21,6 @@ function showProducts(list) {
     makeEl(card, "p", "Rs. " + p.price + ", " + p.category);
   });
 }
-
 // Keep only the products that match BOTH the search text and the category
 function filterProducts() {
   const text = getEl("search").value.toLowerCase();
@@ -31,7 +29,6 @@ function filterProducts() {
     p.name.toLowerCase().includes(text) &&
     (category === "" || p.category === category)));
 }
-
 if (brandProducts.length === 0) {             // wrong or missing brand in the address
   getEl("brandName").textContent = "Brand not found";
   getEl("tools").hidden = true;
