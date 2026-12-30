@@ -1,4 +1,4 @@
-// home.js (Sharif): shows one card for every brand.
+// shows one card for every brand.
 brands.forEach(brand => {
   const count = products.filter(p => p.brand === brand.name).length;
   const card = makeEl(getEl("brands"), "a");
