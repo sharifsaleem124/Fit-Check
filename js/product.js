@@ -1,15 +1,15 @@
-// product.js (Basit and Junaid): product details, review form, saving reviews, ratings.
+// product details, review form, saving reviews, ratings.
 const product = products.find(p => p.id === Number(params.get("id")));
 const bars = { fabric: "Fabric quality", fit: "Fit", color: "Color lasting", value: "Value for money" };
 const allScores = ["stars", "fabric", "fit", "color", "value"];
 
-// Saved reviews live in the browser (localStorage keeps text, so JSON converts)
+// Saved reviews live in the browser
 function loadSaved() {
   try { return JSON.parse(localStorage.getItem("reviews")) || []; }
   catch (e) { return []; }
 }
 
-// Redraw the average, the rating bars and the reviews
+// the rating bars and the reviews
 function refresh() {
   const list = sampleReviews.concat(loadSaved()).filter(r => r.productId === product.id);
   getEl("bars").innerHTML = "";
