@@ -1,5 +1,3 @@
-// common.js: small helpers used by every page.
-
 // Find an element by its id
 function getEl(id) {
   return document.getElementById(id);
@@ -13,11 +11,8 @@ function makeEl(parent, tag, text) {
   parent.appendChild(el);
   return el;
 }
-
-// Values from the address, e.g. brand.html?brand=Urban%20Thread
+// Values from the address
 const params = new URLSearchParams(location.search);
-
-// Put a link like "Home / Brand / Product" into an element.
 // parts is a list like [["Home", "index.html"], ["Urban Thread", ""]] (no link = plain text)
 function makeCrumb(box, parts) {
   parts.forEach((part, i) => {
@@ -27,8 +22,7 @@ function makeCrumb(box, parts) {
   });
 }
 
-// Show a brand's logo on a white box (so dark logos stay visible on the dark theme).
-// If there is no logo file yet, show the brand name as text instead.
+// Show a brand's logo on a white box
 function makeBrandLogo(parent, brand) {
   const box = makeEl(parent, "div");
   box.className = "thumb logo-box";
